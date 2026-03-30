@@ -1,0 +1,22 @@
+/*body{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family:"Roboto";
+
+}
+.container {
+background: linear-gradient( to right, pink, white);
+}
+
+.divbar {
+margin: 0 auto;
+    padding-top: 20px;
+}
+.navdiv {
+display:flex;
+justify-content: space-around;
+line-height: 1.5px;
+color: antiquewhite;
+border: 3px solid;
+}/*
